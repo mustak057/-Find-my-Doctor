@@ -1,0 +1,5 @@
+{
+  "name": "Find my Doctor",
+  "description": "A comprehensive appointment booking SaaS for clinics. Features role-based dashboards for Doctors and Patients, real-time availability management, and appointment analytics.",
+  "requestFramePermissions": []
+}
